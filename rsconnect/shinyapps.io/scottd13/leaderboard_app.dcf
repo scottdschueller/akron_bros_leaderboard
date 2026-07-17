@@ -1,0 +1,12 @@
+name: leaderboard_app
+title: leaderboard_app
+username: scottd13
+account: scottd13
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 11661877
+bundleId: 12278657
+url: https://scottd13.shinyapps.io/leaderboard_app/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
